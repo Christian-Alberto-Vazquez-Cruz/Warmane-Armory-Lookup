@@ -8,13 +8,17 @@ Currently non-functional due to Cloudflare protection implemented on the Warmane
 # Usage 
 1.- Navigate to the project directory.
 
-2.- Open your preferred  terminal emulator (cmd, powershell, bash) in the directory and use **npm start**.
+2.- Modify the roaster array located in the **main.js** file to match your guild's roaster. EEach player must be separated by a comma and wrapped in quotes. Example: **const roaster = ["Player1", "Player2", "Player3", ...]**  
 
+3.- Open your preferred  terminal emulator (cmd, powershell, bash) in the directory and use **npm start**.
+
+# How it works
 - Each attempt to retrieve player information will be displayed in the console.
-- 
-- Once the task is complete, the console will show **Done**. You will  find a file named **"players.json"** containing your roster’s data.
+- Once the task is complete, the console will show **Done**.
+- A file named **players.json** will be generated containing your roster’s data.
 
-> There used to be a simple frontend app that consumed the JSON and displayed a UI for it.
+# Additional Notes
+There used to be a simple frontend app that consumed the JSON and displayed a UI for it, but it wasn't quite finished yet 
 
 
 
